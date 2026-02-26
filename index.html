@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="main.js"></script>
+</head>
+    <style>
+      table{
+        text-align: center;
+      }
+    </style>
+<body>
+<h2>Thêm sản phẩm mới</h2>
+<label for="newProduct"></label>
+<input type="text" id="newProduct" name="newProduct">
+<button onclick="themSP()">Thêm mới</button><hr>
+<h2>Danh sách sản phẩm</h2>
+<table>
+    <thead>
+        <tr>
+          <th style="width: 20px">STT</th>
+          <th style="width: 300px">Tên sản phẩm</th>
+        </tr>
+    </thead>
+  <tbody id="listBody"></tbody>
+</table>
+</body>
+</html>
